@@ -23,7 +23,7 @@ export function Header({ theme, onToggleTheme, onToggleSidebar }: HeaderProps) {
           </Text>
         </Pressable>
 
-        <ThemedText type="subtitle">Dzitalinfo Real Estate</ThemedText>
+        <ThemedText type="subtitle">Dzitalinfo Real Estate 1234</ThemedText>
       </View>
 
       <Pressable onPress={onToggleTheme} style={styles.themeBtn}>
