@@ -8,7 +8,7 @@ export default function ExecDashboardScreen() {
   return (
     <ScrollView contentContainerStyle={styles.container}>
       <View style={styles.heroCard}>
-        <Text style={styles.greeting}>Hello, Marcus Vance</Text>
+        <Text style={styles.greeting}>Hello, Marcus 1234 Vance</Text>
         <View style={styles.dutyRow}>
           <Text style={styles.dutyText}>
             Status: {onDuty ? 'Online / On Duty' : 'Offline'}
